@@ -32,7 +32,7 @@ Official Website: <https://www.photosplat3d.com/>
 ## Downloads
 
 ### 🖥️ Mac App (Full Version)
-**[Download PhotoSplat3D for Mac](https://r2.photosplat3d.com/PhotoSplat3D_v1.1.dmg)**
+**[Download PhotoSplat3D for Mac](https://www.photosplat3d.com/en/)**
 
 Convert 2D photos to 3D Gaussian Splat models with one click.
 
