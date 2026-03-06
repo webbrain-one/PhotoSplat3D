@@ -32,7 +32,7 @@
 ## 下载
 
 ### 🖥️ Mac 应用（完整版）
-**[下载 PhotoSplat3D Mac 版本](https://r2.photosplat3d.com/PhotoSplat3D_v1.0.dmg)**
+**[下载 PhotoSplat3D Mac 版本](https://www.photosplat3d.com/zh/)**
 
 一键将 2D 照片转换为 3D 高斯泼溅模型。
 
